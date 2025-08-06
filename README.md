@@ -1,10 +1,7 @@
 # SEO Content Generator
 
-A simple demo that creates SEO-optimized content using AI. Works without any setup - just clone and run.
+A simple demo that creates SEO-optimized content using AI
 
-## Live Demo
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/your-username/demo-seo-blocks)
 
 ## What It Does
 
@@ -25,7 +22,6 @@ The system tries different methods to create content:
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-**Note:** Works immediately without any API keys.
 
 ## Optional: Add API Keys
 
